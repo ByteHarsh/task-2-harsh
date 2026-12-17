@@ -1,25 +1,68 @@
-# DecodeLabs Frontend Development — Project 1
+# DecodeLabs Frontend Development — Project 2
 
 ## Project
-Northstar Studio — Static Webpage Design
 
-## Files
-- `index.html` — semantic HTML structure
-- `style.css` — external stylesheet
-- `images/` — reserved folder for local image assets (this version loads optimized AVIF/WebP images from Unsplash)
+**Responsive Web Layout**
 
-## Run locally
-1. Extract this folder.
-2. Open `index.html` in a browser, or use VS Code with the Live Server extension.
-3. Internet access is needed for Google Fonts and the remote image URLs.
+## Overview
 
-## Before submission
-- Replace `hello@northstar.example` with a real contact address or a project-appropriate placeholder.
-- Test all image URLs and page layout in your browser.
-- Run the HTML through https://validator.w3.org/
-- Run Lighthouse from Chrome DevTools.
-- Check the page at desktop and mobile widths.
-- Keep both `index.html` and `style.css` in the repository root.
+This project focuses on building a responsive webpage that adapts to different screen sizes, including desktop, tablet, and mobile devices.
 
-## Notes
-The brief does not prescribe a specific website topic. Northstar Studio is an original theme selected to demonstrate the requested header, hero, content grid and footer structure. The project uses semantic landmarks, one H1, external CSS, Grid, Flexbox, alt text, responsive breakpoints and explicit image dimensions.
+The goal is to create a clean, user-friendly layout with proper spacing, alignment, and responsive navigation.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- CSS Media Queries
+- CSS Flexbox
+- CSS Grid
+
+## Features
+
+- Responsive webpage layout
+- Mobile-friendly navigation
+- Responsive header and hero section
+- Flexible content sections
+- Responsive project/work grid
+- Optimized spacing and typography for different screen sizes
+- Clean and structured design
+
+## Project Structure
+
+```text
+task-2-harsh/
+│
+├── index.html
+├── style.css
+├── images/
+└── README.md
+```
+
+## Responsive Breakpoints
+
+The layout is optimized for different screen sizes:
+
+- Mobile: 320px – 650px
+- Tablet: 651px – 900px
+- Desktop: 901px and above
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` in your web browser.
+
+## Learning Outcomes
+
+- Understanding responsive web design.
+- Implementing CSS media queries.
+- Using Flexbox and Grid for layouts.
+- Creating mobile-friendly navigation.
+- Improving layout consistency across devices.
+
+## Internship
+
+**DecodeLabs — Frontend Development Internship**
+
+**Project 2: Responsive Web Layout**
